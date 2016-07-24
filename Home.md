@@ -6,7 +6,6 @@ Learning to Manipulate Objects from Experience
 
 >- [Summary](#summary)
 >- [Quickstart](#quickstart)
->- [Overview](#overview)
 >- [Structure](#structure)
 >- [Video](#video)
 >- [FAQ](#faq)
@@ -63,12 +62,19 @@ Now you can note the output folder(catkin_ws/src/ein/default/). You can rename t
 > endArgs”bottle”setClassLabels
 
 
-Overview
--
-----
 Structure
 -
 ----
+####**step1:**
+- installation
+- get start
+- calibration
+
+####**step2:**
+- create background map
+- make a model
+- picking objects
+
 Video
 -
 ----
