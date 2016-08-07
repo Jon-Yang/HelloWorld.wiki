@@ -96,7 +96,8 @@ FAQ
 -
 ----
 ###Why can not receiving wrist camera images?
-you should open the camera with the Baxter command manually.
+you should open the camera with the Baxter command manually. 
+
 This command lists the cameras: `rosrun baxter_tools camera_control.py -l`
 
 
