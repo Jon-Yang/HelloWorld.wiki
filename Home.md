@@ -96,13 +96,18 @@ FAQ
 -
 ----
 ###Why can not receiving wrist camera images?
-we can open the camera with the Baxter command.
+you should open the camera with the Baxter command manually.
 This command lists the cameras: `rosrun baxter_tools camera_control.py -l`
+
 
 Run camera_control.py with no arguments to see usage. Open and close the cameras until only the left and right hand cameras are open. When it is set up correctly you should see this:
 
->$ rosrun baxter_tools camera_control.py  -l 
->head_camera 
+> $ rosrun baxter_tools camera_control.py  -l
+
+> head_camera 
+
 >left_hand_camera  -  (open) 
+
 >right_hand_camera  -  (open) 
+
 
