@@ -14,7 +14,9 @@ Learning to Manipulate Objects from Experience
 Summary
 -
 ----
+In this project, we learning the ein system first. Ein is software for pick-and-place for Baxter. It can map one side of an object with Baxter's wrist camera in about thirty seconds, then use that model to detect the object, localize it to within 2mm and pick it up. Ein use the back language to control the Baxter.
 
+We set up the system and calibrate it with the Ein, program the specific targets for Baxter with the Back Language. Find and pick the object, finish the movement we want.
 
 Quickstart
 -
@@ -61,6 +63,14 @@ writeFocusedClass
 Now you can note the output folder(catkin_ws/src/ein/default/). You can rename that folder but don't move it. Once renamed to, say, “bottle”, you can reload the object with 
 > endArgs”bottle”setClassLabels
 
+####**step3: movement**
+
+load the workspace
+>story import
+
+movement
+>haveADrink
+
 
 Structure
 -
@@ -75,9 +85,24 @@ Structure
 - make a model
 - picking objects
 
+####**step3:**
+- load a workspace
+- finish a movement
+
 Video
 -
 ----
 FAQ
 -
 ----
+###Why can not receiving wrist camera images?
+we can open the camera with the Baxter command.
+This command lists the cameras: `rosrun baxter_tools camera_control.py -l`
+
+Run camera_control.py with no arguments to see usage. Open and close the cameras until only the left and right hand cameras are open. When it is set up correctly you should see this:
+
+>$ rosrun baxter_tools camera_control.py  -l 
+>head_camera 
+>left_hand_camera  -  (open) 
+>right_hand_camera  -  (open) 
+
