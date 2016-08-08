@@ -95,7 +95,7 @@ Video
 
 <iframe height=498 width=510 src="http://player.youku.com/embed/XMTY3MzIxMjY4NA==" frameborder=0 allowfullscreen></iframe>
 
-[![Everything Is AWESOME](http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](http://player.youku.com/player.php/sid/XMTY3MzIxMjY4NA==/v.swf "BIRL_EIN_DEMO")
+[![Everything Is AWESOME](http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](http://v.youku.com/v_show/id_XMTY3MzIxMjY4NA==.html "BIRL_EIN_DEMO")
 
 FAQ
 -
