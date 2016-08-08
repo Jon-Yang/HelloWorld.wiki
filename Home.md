@@ -95,6 +95,7 @@ Video
 
 <iframe height=498 width=510 src="http://player.youku.com/embed/XMTY3MzIxMjY4NA==" frameborder=0 allowfullscreen></iframe>
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 
 FAQ
 -
