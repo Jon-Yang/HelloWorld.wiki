@@ -92,8 +92,8 @@ Structure
 Video
 -
 ----
-http://v.youku.com/v_show/id_XMTY3MzIxMjY4NA==.html
-FAQ
+
+<embed src="http://player.youku.com/player.php/sid/XMTY3MzIxMjY4NA==/v.swf" allowFullScreen="true" quality="high" width="480" height="400" align="middle" allowScriptAccess="always" type="application/x-shockwave-flash"></embed>FAQ
 -
 ----
 ###Why can not receiving wrist camera images?
