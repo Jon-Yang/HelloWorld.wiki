@@ -93,7 +93,9 @@ Video
 -
 ----
 
-<embed src="http://player.youku.com/player.php/sid/XMTY3MzIxMjY4NA==/v.swf" allowFullScreen="true" quality="high" width="480" height="400" align="middle" allowScriptAccess="always" type="application/x-shockwave-flash"></embed>FAQ
+<embed src="http://player.youku.com/player.php/sid/XMTY3MzIxMjY4NA==/v.swf" allowFullScreen="true" quality="high" width="480" height="400" align="middle" allowScriptAccess="always" type="application/x-shockwave-flash"></embed>
+
+FAQ
 -
 ----
 ###Why can not receiving wrist camera images?
