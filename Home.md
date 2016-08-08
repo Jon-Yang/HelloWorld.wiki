@@ -95,7 +95,7 @@ Video
 
 <iframe height=498 width=510 src="http://player.youku.com/embed/XMTY3MzIxMjY4NA==" frameborder=0 allowfullscreen></iframe>
 
-[![Everything Is AWESOME](http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](http://v.youku.com/v_show/id_XMTY3MzIxMjY4NA==.html "BIRL_EIN_DEMO")
+[![BIRL_EIN_DEMO](http://www.generationrobots.com/blog/wp-content/uploads/2015/04/manufacturing-baxter-robot-width-687-687x515.jpg)](http://v.youku.com/v_show/id_XMTY3MzIxMjY4NA==.html "BIRL_EIN_DEMO")
 
 FAQ
 -
@@ -115,5 +115,4 @@ Run camera_control.py with no arguments to see usage. Open and close the cameras
 >left_hand_camera  -  (open) 
 
 >right_hand_camera  -  (open) 
-
 
